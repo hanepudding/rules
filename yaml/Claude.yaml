@@ -1,0 +1,21 @@
+payload:
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN,cdn.usefathom.com
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,claude.design
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - IP-ASN,399358,no-resolve
+  - IP-CIDR,160.79.104.0/21,no-resolve
+  - IP-CIDR,153.61.0.0/16,no-resolve
+  - IP-CIDR6,2607:6bc0::/32,no-resolve
